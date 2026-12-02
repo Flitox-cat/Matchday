@@ -175,6 +175,7 @@ fun MarketsTab(item: MatchItem, state: DetailUiState) {
         return
     }
     Column {
+        if (item.competition.sport == com.matchday.app.domain.SportType.FOOTBALL && item.status == com.matchday.app.domain.MatchStatus.UPCOMING) CustomBetCard(item, a)
         TopSelectionsCard(item, a, state.insights, compact = false)
         ProfilesCard(a)
         InfoCard {
